@@ -1451,7 +1451,7 @@ then
 	RESTORE_SCRIPT_INSERT "sudo mount ${DATA[0]} /mnt/cya/"
 	RESTORE_SCRIPT_INSERT ""
 
-	# Is home on seperate partition add mount
+	# Is home on separate partition add mount
 	HOME_DEVICE=`mount | grep "/home"`
 	if [[ $HOME_DEVICE ]]
 	then
